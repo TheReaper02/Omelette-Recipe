@@ -1,0 +1,213 @@
+
+body {
+    background-color: hsl(30, 54%, 90%);
+    font-family: 'Outfit', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+.box {
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+}
+
+.box img {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-family: 'Young Serif', serif;
+    font-size: 2.5rem;
+    color: hsl(24, 5%, 18%);
+    margin-bottom: 20px;
+    font-weight: lighter;
+}
+
+.description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.95rem;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.preparation-time {
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    font-family: 'Young Serif', serif;
+    font-size: 1.5rem;
+    color: hsl(332, 51%, 32%);
+    margin-bottom: 0;
+    font-weight: 600;
+    margin-top: 0;
+    font-weight: 500;
+}
+
+.time-list {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    gap: 16px;
+    padding: 10px;
+    margin: 10px 0;
+    margin-top: 0;
+    padding-bottom: 0;
+}
+
+.time-list li {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.95rem;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 5px;
+    padding-left: 15px;
+}
+
+.time-label {
+    font-weight: 600;
+    color: hsl(332, 51%, 32%);
+}
+
+.ingredients {
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.ingredients-list {
+    list-style-type: disc;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 5px;
+}
+
+.ingredients-list li {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.95rem;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.divider {
+    height: 1px;
+    background-color: hsl(30, 18%, 87%);
+    width: 100%;
+    margin: 30px 0;
+}
+
+.subtitle1 {
+    font-family: 'Young Serif', serif;
+    font-size: 1.5rem;
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 0;
+    font-weight: lighter;
+    margin-top: 20px;
+}
+
+
+.instructions {
+    padding: 20px;
+}
+
+.instructions-list {
+    list-style-type: decimal;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.instructions-list li::marker {
+    font-weight: 600;
+    color: hsl(14, 45%, 36%);
+    font-size: 1.05rem;
+}
+
+.instructions li {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.95rem;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+
+.instruction-label {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.nutrition-list {
+    list-style-type: none;
+    padding: 0 40px;
+    margin: 0;
+}
+
+.nutrition-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition-list li:last-child{
+    border-bottom: none;
+}
+
+.nutrient {
+    flex: 1;
+    text-align: left;
+}
+
+.value {
+    font-weight: bold;
+    color: hsl(14, 45%, 36%);
+    min-width: 100px;
+    text-align: right;
+}
+
+.attribution {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.8rem;
+    color: hsl(30, 10%, 34%);
+    margin-top: 40px;
+}
+
+.attribution a {
+    color: hsl(14, 45%, 36%);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 375px) {
+    .box {
+        width: 90%;
+    }
+}
+
+@media (min-width: 1440px) {
+    .box {
+        width: 350px;
+    }
+}
